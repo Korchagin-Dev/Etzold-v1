@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ETZOLD GmbH</title>
+  <meta name="description" content="" />
+  <meta name="theme-color" content="#6ba827" />
+  <link rel="icon" href="img/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="contact" data-title="meta.contact.t" data-desc="meta.contact.d">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="blob blob-1" data-parallax="0.25" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg" data-parallax="0.3" style="background-image:url(img/workshop.jpg)"></div>
+      <div class="container page-hero__inner">
+        <nav class="crumbs reveal"><a href="index.html" data-i18n="nav.home"></a><span>/</span><b data-i18n="nav.contact"></b></nav>
+        <h1 class="page-hero__title reveal" data-i18n="cta.title"></h1>
+        <p class="page-hero__lead reveal" data-i18n="cta.p1"></p>
+      </div>
+    </section>
+
+    <section class="section contact" id="form">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <span class="tag" data-i18n="cta.tag"></span>
+          <h2 class="h2" data-i18n="btn.contact"></h2>
+          <p data-i18n="cta.p2"></p>
+          <p data-i18n="cta.p3"></p>
+          <div class="contact-card glass">
+            <h3 data-i18n="ct.title"></h3>
+            <address><b>Etzold GmbH</b><br />Industriring 14<br />04626 Schmölln<br /><span data-i18n="ct.country"></span></address>
+            <a class="contact-line" href="mailto:info@etzold-gmbh.de"><i>✉</i>info@etzold-gmbh.de</a>
+            <a class="contact-line" href="tel:+493449157216"><i>☏</i>+49 34491 57216</a>
+          </div>
+          <ol class="mini-steps">
+            <li><b>1</b><span data-i18n="p1.t"></span></li>
+            <li><b>2</b><span data-i18n="p2.t"></span></li>
+            <li><b>3</b><span data-i18n="p3.t"></span></li>
+          </ol>
+        </div>
+
+        <form class="form glass reveal" id="leadForm" action="https://formsubmit.co/i.korchagin@me.com" method="POST" enctype="multipart/form-data" novalidate>
+          <h3 class="form__title" data-i18n="f.title"></h3>
+          <input type="hidden" name="_subject" id="fSubject" value="Neue Anfrage — Etzold GmbH" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" id="fNext" value="" />
+          <input type="hidden" name="Sprache / Language" id="fLang" value="de" />
+          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" />
+
+          <div class="form__row">
+            <label class="field"><span data-i18n="f.name"></span><input name="Name" required autocomplete="name" /></label>
+            <label class="field"><span data-i18n="f.company"></span><input name="Firma / Company" autocomplete="organization" /></label>
+          </div>
+          <div class="form__row">
+            <label class="field"><span data-i18n="f.email"></span><input type="email" name="email" required autocomplete="email" /></label>
+            <label class="field"><span data-i18n="f.phone"></span><input type="tel" name="Telefon / Phone" autocomplete="tel" /></label>
+          </div>
+          <label class="field"><span data-i18n="f.type"></span>
+            <select name="Projektart / Project type" id="fType" required>
+              <option value="" data-i18n="f.select"></option>
+              <option data-i18n="f.t1"></option><option data-i18n="f.t2"></option><option data-i18n="f.t3"></option>
+              <option data-i18n="f.t4"></option><option data-i18n="f.t5"></option><option data-i18n="f.t6"></option>
+              <option data-i18n="f.t7"></option>
+            </select>
+          </label>
+          <label class="field"><span data-i18n="f.desc"></span><textarea name="Nachricht / Message" rows="5" required></textarea></label>
+          <label class="file" id="fileDrop">
+            <input type="file" name="attachment" id="fFile" accept=".pdf,.dwg,.dxf,.step,.stp,.iges,.igs,.jpg,.jpeg,.png,.zip" />
+            <span class="file__icon">⬆</span>
+            <span class="file__txt"><b data-i18n="f.file"></b><small data-i18n="f.fileHint" id="fileName"></small></span>
+          </label>
+          <p class="form__privacy" data-i18n="f.privacyNotice"></p>
+          <button type="submit" class="btn btn--orange btn--lg btn--block" id="fBtn"><span data-i18n="f.btn"></span><i class="arrow">→</i></button>
+          <p class="form__micro" data-i18n="cta.micro"></p>
+          <p class="form__req" data-i18n="f.req"></p>
+          <p class="form__msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="map glass reveal">
+          <div class="map__card">
+            <b>Etzold GmbH</b><span>Industriring 14, 04626 Schmölln</span>
+            <a class="btn btn--orange btn--sm" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" href="https://www.google.com/maps/search/?api=1&amp;query=Etzold+GmbH+Industriring+14+04626+Schm%C3%B6lln"><span data-i18n="btn.route"></span><i class="arrow">→</i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ETZOLD GmbH</title>
+  <meta name="description" content="" />
+  <meta name="theme-color" content="#6ba827" />
+  <link rel="icon" href="img/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="projects" data-title="meta.projects.t" data-desc="meta.projects.d">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="blob blob-1" data-parallax="0.25" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg" data-parallax="0.3" style="background-image:url(img/plant-hopper.jpg)"></div>
+      <div class="container page-hero__inner">
+        <nav class="crumbs reveal"><a href="index.html" data-i18n="nav.home"></a><span>/</span><b data-i18n="nav.projects"></b></nav>
+        <h1 class="page-hero__title reveal" data-i18n="proj.title"></h1>
+        <p class="page-hero__lead reveal" data-i18n="proj.sub"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters reveal" id="filters">
+          <button class="active" data-filter="all" data-i18n="flt.all"></button>
+          <button data-filter="industry" data-i18n="flt.industry"></button>
+          <button data-filter="vehicle" data-i18n="flt.vehicle"></button>
+          <button data-filter="stairs" data-i18n="flt.stairs"></button>
+          <button data-filter="gates" data-i18n="flt.gates"></button>
+        </div>
+        <div class="gallery" id="gallery"></div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container work-grid">
+        <div class="reveal">
+          <span class="tag" data-i18n="proj.tag"></span>
+          <h2 class="h2" data-i18n="proj.workTitle"></h2>
+          <p class="sub" data-i18n="proj.sub"></p>
+        </div>
+        <ul class="why__list" data-i18n-list="proj.list"></ul>
+      </div>
+    </section>
+
+    <div data-include="cta"></div>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" aria-label="Close">×</button>
+      <button class="lightbox__nav lightbox__prev" aria-label="Previous">←</button>
+      <figure><img alt="" /><figcaption></figcaption></figure>
+      <button class="lightbox__nav lightbox__next" aria-label="Next">→</button>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

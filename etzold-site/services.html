@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ETZOLD GmbH</title>
+  <meta name="description" content="" />
+  <meta name="theme-color" content="#6ba827" />
+  <link rel="icon" href="img/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="services" data-title="meta.services.t" data-desc="meta.services.d">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="blob blob-1" data-parallax="0.25" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg" data-parallax="0.3" style="background-image:url(img/tank.jpg)"></div>
+      <div class="container page-hero__inner">
+        <nav class="crumbs reveal"><a href="index.html" data-i18n="nav.home"></a><span>/</span><b data-i18n="nav.services"></b></nav>
+        <h1 class="page-hero__title reveal" data-i18n="srv.title"></h1>
+        <p class="page-hero__lead reveal" data-i18n="srv.sub"></p>
+        <div class="page-hero__chips reveal">
+          <a href="#industrial" data-i18n="srv1.t"></a>
+          <a href="#custom" data-i18n="srv2.t"></a>
+          <a href="#frames" data-i18n="srv3.t"></a>
+          <a href="#structures" data-i18n="srv4.t"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container svc-list">
+        <!-- 01 -->
+        <article class="svc" id="industrial">
+          <div class="svc__media reveal">
+            <img src="img/tank.jpg" alt="" loading="lazy" data-parallax-img="0.05" />
+            <img class="svc__media2" src="img/plant-hopper.jpg" alt="" loading="lazy" />
+            <span class="svc__num">01</span>
+          </div>
+          <div class="svc__body glass reveal">
+            <h2 class="h3" data-i18n="srv1.t"></h2>
+            <p class="q" data-i18n="srv1.q"></p>
+            <p data-i18n="srv1.p1"></p>
+            <p data-i18n="srv1.p2"></p>
+            <div class="formats"><span>PDF / DWG</span><span>STEP</span><span>IGES</span><span data-i18n="srv.fmt.spec"></span></div>
+            <a href="contact.html" class="btn btn--orange"><span data-i18n="btn.quote"></span><i class="arrow">→</i></a>
+          </div>
+        </article>
+        <!-- 02 -->
+        <article class="svc svc--rev" id="custom">
+          <div class="svc__media reveal">
+            <img src="img/generated.jpg" alt="" loading="lazy" data-parallax-img="0.05" />
+            <img class="svc__media2" src="img/bending.jpg" alt="" loading="lazy" />
+            <span class="svc__num">02</span>
+          </div>
+          <div class="svc__body glass reveal">
+            <h2 class="h3" data-i18n="srv2.t"></h2>
+            <p class="q" data-i18n="srv2.q"></p>
+            <p data-i18n="srv2.p1"></p>
+            <p data-i18n="srv2.p2"></p>
+            <p class="list-lead" data-i18n="srv2.lead"></p>
+            <ul class="checks" data-i18n-list="srv2.list"></ul>
+            <a href="contact.html" class="btn btn--orange"><span data-i18n="btn.discuss"></span><i class="arrow">→</i></a>
+          </div>
+        </article>
+        <!-- 03 -->
+        <article class="svc" id="frames">
+          <div class="svc__media reveal">
+            <img src="img/bus-frame.jpg" alt="" loading="lazy" data-parallax-img="0.05" />
+            <img class="svc__media2" src="img/pump-frame.jpg" alt="" loading="lazy" />
+            <span class="svc__num">03</span>
+          </div>
+          <div class="svc__body glass reveal">
+            <h2 class="h3" data-i18n="srv3.t"></h2>
+            <p data-i18n="srv3.p1"></p>
+            <p data-i18n="srv3.p2"></p>
+            <ul class="checks" data-i18n-list="srv3.list"></ul>
+            <a href="contact.html" class="btn btn--orange"><span data-i18n="btn.quote"></span><i class="arrow">→</i></a>
+          </div>
+        </article>
+        <!-- 04 -->
+        <article class="svc svc--rev" id="structures">
+          <div class="svc__media reveal">
+            <img src="img/stair-zwenkau.jpg" alt="" loading="lazy" data-parallax-img="0.05" />
+            <img class="svc__media2" src="img/railing.jpg" alt="" loading="lazy" />
+            <span class="svc__num">04</span>
+          </div>
+          <div class="svc__body glass reveal">
+            <h2 class="h3" data-i18n="srv4.t"></h2>
+            <p data-i18n="srv4.p1"></p>
+            <p class="list-lead" data-i18n="srv4.lead"></p>
+            <ul class="checks" data-i18n-list="srv4.list"></ul>
+            <p data-i18n="srv4.p2"></p>
+            <div class="promo-note"><b>−15%</b><span data-i18n="srv4.promo"></span></div>
+            <a href="contact.html" class="btn btn--orange"><span data-i18n="btn.consult"></span><i class="arrow">→</i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div data-include="process"></div>
+    <div data-include="offer"></div>
+    <div data-include="cta"></div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
