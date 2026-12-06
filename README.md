@@ -10,6 +10,7 @@
 ![Industry](https://img.shields.io/badge/отрасль-металлообработка-444?style=for-the-badge)
 
 </div>
+<img width="1184" height="813" alt="Снимок экрана — 2026-12-06 в 18 54 14" src="https://github.com/user-attachments/assets/77963cc7-41dc-4733-805e-2c1425a18c4b" />
 
 ---
 
