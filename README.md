@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔩 ETZOLD GmbH · Metallbau
+# ETZOLD GmbH · Metallbau
 
 ### Многостраничный сайт немецкой металлообрабатывающей компании из Шмёльна
 
